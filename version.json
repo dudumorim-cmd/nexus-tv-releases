@@ -1,9 +1,1 @@
-{
-  "versionName": "3.11",
-  "versionCode": 122,
-  "apkUrl": "https://raw.githubusercontent.com/dudumorim-cmd/nexus-tv-releases/main/nexus-tv-3.11.apk",
-  "directUrl": "https://raw.githubusercontent.com/dudumorim-cmd/nexus-tv-releases/main/nexus-tv-3.11.apk",
-  "sha256": "9ec1055cbade865e13ddfb25f979f9ff088bd69d392c58123b4093dc41394ad6",
-  "changelog": "Corrige canais travados em carregamento infinito (bug de calibração do servidor + build com dependências de teste revertidas).",
-  "notes": "v3.11: reverte mudanças experimentais de teste de TLS que tinham ficado na v3.10 por engano (OkHttp e targetSdk voltam ao normal)."
-}
+{"versionName":"3.12","versionCode":123,"apkUrl":"https://raw.githubusercontent.com/dudumorim-cmd/nexus-tv-releases/main/nexus-tv-3.12.apk","directUrl":"https://raw.githubusercontent.com/dudumorim-cmd/nexus-tv-releases/main/nexus-tv-3.12.apk","sha256":"f75d1495ae53aaf82bde88117fc55775aec4f9f1c1cf7122e2355bc31996d388","changelog":"Remove conteudo BTV dos assets do APK; catalogo agora vem do Cloudflare D1 (Eppi).","notes":"v3.12: assets BTV removidos, catalogo Eppi carrega automaticamente apos instalar."}
