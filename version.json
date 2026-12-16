@@ -1,1 +1,7 @@
-{"releaseNotes":"Apenas canais UniTV (497 canais reais), aba Nexus removida (3.15)","sha256":"0c491ff205a70a8aaafe187ec995f35b4fd47b63e53e9863af63f1d1b5f8c08c","versionName":"3.15","versionCode":126,"apkUrl":"https://raw.githubusercontent.com/dudumorim-cmd/nexus-tv-releases/main/nexus-tv-3.15.apk"}
+{
+  "versionCode": 127,
+  "versionName": "3.16",
+  "apkUrl": "https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.16/app-release.apk",
+  "changelog": "Canais UniTV (497 canais NV) recarregam automaticamente após qualquer limpeza de cache",
+  "sha256": "d8fbaed7809ac2d5c25486f01a2ed9f3e4783e1fd0d89ac09479ea690b3dd360"
+}
