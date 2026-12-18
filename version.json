@@ -1,1 +1,1 @@
-{"versionCode":133,"versionName":"3.22","apkUrl":"https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.22/NexusTV-v3.22.apk","changelog":"Remove canais auraparceria; apenas 497 canais UniTV NV","sha256":"e8f931b3c523339c0ef1efb8bae5117f6586cf9a62832d7c6a50c9a53d62aaaa"}
+{"versionCode":134,"versionName":"3.23","apkUrl":"https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.23/NexusTV-v3.23.apk","changelog":"Corrige streaming canais NV: timeout 20s + CDN direto","sha256":"cd9fb9fe30b134a129996b1e5e40eed41e9a6f3d5afe66df17470cea3ba9e960"}
