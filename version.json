@@ -1,8 +1,7 @@
 {
-  "versionName": "3.39",
-  "versionCode": 150,
-  "apkUrl": "https://raw.githubusercontent.com/dudumorim-cmd/nexus-tv-releases/main/nexus-tv-3.39.apk",
-  "sha256": "bc4e242ded2c780642dcb5ea04481a4165c6a9de9c3ffc1b9b8697d59f8f3c4a",
-  "changelog": "4706 canais Eppi/AURA integrados. Certificados Let's Encrypt para Android antigo. Auto-sync a cada 2h.",
-  "notes": "v3.39: canais Eppi via Cloudflare Worker com MAC e auto-sync."
+  "versionCode": 151,
+  "versionName": "3.40",
+  "apkUrl": "https://raw.githubusercontent.com/dudumorim-cmd/nexus-tv-releases/main/nexus-tv-3.40.apk",
+  "sha256": "a6c334b82a5e0caf99178650c9d6325f1b0e7f6e9b5f0ed6067b011713634c04",
+  "changelog": "3961 canais Eppi/AURA incluídos no app. Fix playback via relay."
 }
