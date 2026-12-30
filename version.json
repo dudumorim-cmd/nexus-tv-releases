@@ -1,6 +1,7 @@
 {
   "versionName": "3.41",
   "versionCode": 152,
+  "sha256": "c4c3d4308f2080268db50917b8c7d73b1995dfa1a7cca17a7318674566ffff77",
   "releaseDate": "2026-12-31T00:00:00Z",
   "changelog": [
     "497 canais UniTV importados",
@@ -8,5 +9,5 @@
     "Integração Cloudflare Catalog D1"
   ],
   "apkUrl": "https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.41/app-release.apk",
-  "downloadUrl": "https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.41/nexus-v3.41.aab"
+  "downloadUrl": "https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.41/app-release.apk"
 }
