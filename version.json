@@ -1,7 +1,12 @@
 {
-  "versionCode": 151,
-  "versionName": "3.40",
-  "apkUrl": "https://raw.githubusercontent.com/dudumorim-cmd/nexus-tv-releases/main/nexus-tv-3.40.apk",
-  "sha256": "a6c334b82a5e0caf99178650c9d6325f1b0e7f6e9b5f0ed6067b011713634c04",
-  "changelog": "3961 canais Eppi/AURA incluídos no app. Fix playback via relay."
+  "versionName": "3.41",
+  "versionCode": 152,
+  "releaseDate": "2026-12-31T00:00:00Z",
+  "changelog": [
+    "497 canais UniTV importados",
+    "Canais Eppi desativados (source=eppi inactive)",
+    "Integração Cloudflare Catalog D1"
+  ],
+  "apkUrl": "https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.41/app-release.apk",
+  "downloadUrl": "https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.41/nexus-v3.41.aab"
 }
