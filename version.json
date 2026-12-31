@@ -1,9 +1,9 @@
 {
-  "versionName": "3.43",
-  "versionCode": 154,
-  "sha256": "3d0b705524b62e4aada00fd4ad5d032c7638f83ca17d1804385876895dd7bbb5",
-  "releaseDate": "2026-12-31T06:00:00Z",
-  "changelog": ["UniTV Serverless Provider integrado","100% Serverless - sem dependência de box/PC","Fly.io + Cloudflare architecture","Curve25519 + AES-128 encryption","50+ canais dinâmicos"],
-  "apkUrl": "https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.43/nexus-tv-3.43.apk",
-  "downloadUrl": "https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.43/nexus-tv-3.43.apk"
+  "versionName": "3.44",
+  "versionCode": 155,
+  "sha256": "e89bdc8333b6e26feea9ee126c8054f4ecd308d877401ec55cb99cd97b14d084",
+  "releaseDate": "2026-12-31T18:00:00Z",
+  "changelog": ["Fix: catálogo completo de canais (502+)","Proxy API unificado no relay Worker","Correção de refresh de catálogo ao vivo"],
+  "apkUrl": "https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.44/nexus-tv-3.44.apk",
+  "downloadUrl": "https://github.com/dudumorim-cmd/nexus-tv-releases/releases/download/v3.44/nexus-tv-3.44.apk"
 }
